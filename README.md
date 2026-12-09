@@ -5,7 +5,7 @@
 
 A [Model Context Protocol](https://modelcontextprotocol.io) server for [Oblio.eu](https://www.oblio.eu). It lets Claude Desktop or any other MCP client issue invoices, proformas and delivery notices, collect payments, submit e-Factura to Romania's SPV, and look up your account's reference data in plain language.
 
-> **A newer server exists.** The [Oblio server in foreverworks/mcps](https://github.com/foreverworks/mcps/tree/main/servers/oblio) is this project's successor. It is on npm, has your client ask you before anything that makes or changes a fiscal document, and is where new features go. This one gets no new features. It still covers delivery notices, webhooks and e-Factura submission, which the successor does not have, so stay here if you need those.
+> **Archived.** The [Oblio server in foreverworks/mcps](https://github.com/foreverworks/mcps/tree/main/servers/oblio) is this project's successor: it is on npm, has your client ask you before anything that makes or changes a fiscal document, and is where fixes and new features go. This repository is read-only now. Its code still runs as it is if you depend on delivery notices, webhooks or e-Factura submission, which the successor leaves out on purpose (its README says why).
 
 > Unofficial community project. Not affiliated with or endorsed by Oblio Software; it builds on their public API and official Node SDK.
 
